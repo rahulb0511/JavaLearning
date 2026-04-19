@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/0. JavaNotes/0. JavaNotes.iml" filepath="$PROJECT_DIR$/0. JavaNotes/0. JavaNotes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1. OOP/1. OOP.iml" filepath="$PROJECT_DIR$/1. OOP/1. OOP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/2. Variables/2. Variables.iml" filepath="$PROJECT_DIR$/2. Variables/2. Variables.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collection2/Collection2.iml" filepath="$PROJECT_DIR$/Collection2/Collection2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Collections/Collections.iml" filepath="$PROJECT_DIR$/Collections/Collections.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Constructors/Constructors.iml" filepath="$PROJECT_DIR$/Constructors/Constructors.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EnumExample/EnumExample.iml" filepath="$PROJECT_DIR$/EnumExample/EnumExample.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ExceptionHandling/ExceptionHandling.iml" filepath="$PROJECT_DIR$/ExceptionHandling/ExceptionHandling.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GenericClass/GenericClass.iml" filepath="$PROJECT_DIR$/GenericClass/GenericClass.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Interface/Interface.iml" filepath="$PROJECT_DIR$/Interface/Interface.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JavaLearning.iml" filepath="$PROJECT_DIR$/JavaLearning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Methods/Methods.iml" filepath="$PROJECT_DIR$/Methods/Methods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/NestedClass/NestedClass.iml" filepath="$PROJECT_DIR$/NestedClass/NestedClass.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OperatorsAndControlFlow/OperatorsAndControlFlow.iml" filepath="$PROJECT_DIR$/OperatorsAndControlFlow/OperatorsAndControlFlow.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PojoAndImmutableAndFinalClass/PojoAndImmutableAndFinalClass.iml" filepath="$PROJECT_DIR$/PojoAndImmutableAndFinalClass/PojoAndImmutableAndFinalClass.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SingletonClass/SingletonClass.iml" filepath="$PROJECT_DIR$/SingletonClass/SingletonClass.iml" />
+    </modules>
+  </component>
+</project>
